@@ -1,5 +1,5 @@
 <!-- The Singularity Workshop moniker -->
-<p align="center"><a href="https://github.com/TrentBest"><img src="https://raw.githubusercontent.com/TrentBest/FSM_COS/master/Documentation/Branding/TheSingularityWorkshop.png" alt="The Singularity Workshop" width="720" /></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/TrentBest/FSM_COS/master/Documentation/Branding/TheSingularityWorkshop.png"><img src="https://raw.githubusercontent.com/TrentBest/FSM_COS/master/Documentation/Branding/TheSingularityWorkshop.png" alt="The Singularity Workshop" width="720" /></a></p>
 
 # The Singularity Workshop — Benchmarks
 
@@ -17,14 +17,23 @@ This repository is the index and governance contract for performance evidence ac
 Renderer and Visualization are consumed as MicroBundles. Their benchmarks must measure composition and execution in that consumption model, not assume NuGet package boundaries.
 
 ## Registered benchmark domains
+
 | Domain | Harness | Evidence status |
 |---|---|---|
-| FSM runtime | [FSM_API_Benchmark](https://github.com/TrentBest/FSM_API_Benchmark) | Existing operation/stress harness; historical timings require provenance verification; report-only regression posture |
-| Compute operating system | [FSM_COS_Benchmarks](https://github.com/TrentBest/FSM_COS_Benchmarks) | `master` retains a SHA-256 primitive; `development` contains stable-ID manifest/catalog/validation, composition, dependency, failure, load-callback, and runtime-lookup workloads. A 101-case / 15-report CI run passed on 2026-11-06; results remain exploratory ShortRun evidence, not calibrated baselines |
-| Serialization | [FSM_Serialization_Benchmarks](https://github.com/TrentBest/FSM_Serialization_Benchmarks) | Published-package and development-source lanes separated; harness incomplete |
-| Cross-ecosystem index | This repository | Catalog and contract established; no composite results claimed |
+| FSM runtime | [FSM_API_Benchmark](https://github.com/TrentBest/FSM_API_Benchmark) | Matched execution, integer runtime scaling, sparse identities, and scheduler fan-out experiments; calibrated baselines still in progress |
+| Compute OS | [FSM_COS_Benchmarks](https://github.com/TrentBest/FSM_COS_Benchmarks) | 101-case / 15-report exploratory run; not a calibrated baseline |
+| Serialization | [FSM_Serialization_Benchmarks](https://github.com/TrentBest/FSM_Serialization_Benchmarks) | Published-package and development-source lanes separated; harness expansion ongoing |
+| Renderer | [Renderer.Benchmarks](https://github.com/TrentBest/TheSingularityWorkshop.Renderer.Benchmarks) | Observer-relative math, selection, scheduling and population experiments; complete rendering/GPU evidence remains future work |
+| Physics | [Benchmarks.Physics](https://github.com/TrentBest/TheSingularityWorkshop.Benchmarks.Physics) | Vector layout, broadphase and deterministic N-body CPU experiments |
+| GUI | [Benchmarks.GUI](https://github.com/TrentBest/TheSingularityWorkshop.Benchmarks.GUI) | WPF lifecycle and Blazor render/browser adapter comparisons; measurement boundaries documented |
+| DataWarehouse | [Benchmarks.DataWarehouse](https://github.com/TrentBest/TheSingularityWorkshop.Benchmarks.DataWarehouse) | Access, lifecycle, growth, handle and dirty-tracking workloads |
+| Gestures | [Benchmarks.Gestures](https://github.com/TrentBest/TheSingularityWorkshop.Benchmarks.Gestures) | Incremental hierarchy and crowd pose-evaluation workloads |
+| Headless AI | [HeadlessAi.Benchmarks](https://github.com/TrentBest/TheSingularityWorkshop.HeadlessAi.Benchmarks) | Local invocation overhead through deterministic in-memory HTTP; excludes model inference/network |
+| MicroBundle domain | [MicroBundleDomain_Benchmarks](https://github.com/TrentBest/MicroBundleDomain_Benchmarks) | Descriptor construction/validation/materialization; distinct from FSM_COS composition |
+| Neural networks | [Benchmarks.NeuralNetworks](https://github.com/TrentBest/TheSingularityWorkshop.Benchmarks.NeuralNetworks) | Contract only; no executable implementation or timing baseline yet |
+| Cross-ecosystem index | This repository | Catalog and evidence contract established; no composite execution or aggregated result history claimed |
 
-GUI, Renderer, Visualization, DataWarehouse, and AI are candidates for registration after their executable harnesses and ownership boundaries are verified. A proposed domain is not evidence that a benchmark exists or has run. See [the benchmark catalog](docs/BENCHMARK_CATALOG.md).
+Visualization and genuinely cross-domain composite workloads remain candidates for registration after executable harnesses and ownership boundaries are verified. A proposed domain is not evidence that a benchmark exists or has run. See [the benchmark catalog](docs/BENCHMARK_CATALOG.md) for permanent IDs, methodology, provenance requirements, current coverage, and gaps.
 
 ## Evidence model
 Every comparable result identifies benchmark ID, source and harness commits, package/version or source lane, workload parameters, runtime, OS/CPU, configuration, and dependency versions. Preserve raw artifacts immutably. Correctness checks are independent of timed operations wherever practical. Report distributions, throughput, allocations, and GC behavior where relevant; disclose setup, copying, pooling, ownership, security, validation, and instrumentation costs.
