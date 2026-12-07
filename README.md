@@ -20,9 +20,9 @@ Renderer and Visualization are consumed as MicroBundles. Their benchmarks must m
 
 | Domain | Harness | Evidence status |
 |---|---|---|
-| FSM runtime | [FSM_API_Benchmark](https://github.com/TrentBest/FSM_API_Benchmark) | Matched execution, integer runtime scaling, sparse identities, and scheduler fan-out experiments; calibrated baselines still in progress |
+| FSM runtime | [FSM_API_Benchmark](https://github.com/TrentBest/FSM_API_Benchmark) | Scheduler fan-out PR #14 passes Dry CI and is source-backed; calibrated baselines still in progress |
 | Compute OS | [FSM_COS_Benchmarks](https://github.com/TrentBest/FSM_COS_Benchmarks) | 101-case / 15-report exploratory run; not a calibrated baseline |
-| Serialization | [FSM_Serialization_Benchmarks](https://github.com/TrentBest/FSM_Serialization_Benchmarks) | Published-package and development-source lanes separated; harness expansion ongoing |
+| Serialization | [FSM_Serialization_Benchmarks](https://github.com/TrentBest/FSM_Serialization_Benchmarks) | Experience Brotli codec smoke passes; repeated Release measurements pending; published/source lanes remain separate |
 | Renderer | [Renderer.Benchmarks](https://github.com/TrentBest/TheSingularityWorkshop.Renderer.Benchmarks) | Observer-relative math, selection, scheduling and population experiments; complete rendering/GPU evidence remains future work |
 | Physics | [Benchmarks.Physics](https://github.com/TrentBest/TheSingularityWorkshop.Benchmarks.Physics) | Vector layout, broadphase and deterministic N-body CPU experiments |
 | GUI | [Benchmarks.GUI](https://github.com/TrentBest/TheSingularityWorkshop.Benchmarks.GUI) | WPF lifecycle and Blazor render/browser adapter comparisons; measurement boundaries documented |
